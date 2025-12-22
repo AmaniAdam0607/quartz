@@ -12,7 +12,7 @@ I am currently working and interested in
 * Software Development 
 * Education.
 
-I believe that education is accessible to all, it is the power which God have given us to influence our lives.
+I believe that education is accessible should be  all, it is the power which God have given us to influence our lives.
 
 This is my personal blog powered by quartz. Here i will be sharing my studies, my finds, and other interests including my views on movies and music.
 
